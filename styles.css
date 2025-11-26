@@ -1,0 +1,62 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 50px 50px;
+    padding: 10px 10px;
+    align-items: center;
+    background-color: #141313;
+    color: #E4E4E4;
+    font-family: 'Parkinsans';
+}
+
+#myH1 {
+    font-family: 'Michroma';
+}
+
+#charLength {
+    margin-top: 20px;
+    margin-left: 5px;
+    font-family: 'Parkinsans';
+    border-radius: 5px;
+    padding: 3px 10px;
+    font-size: 1.2em;
+    max-width: 70px;
+    text-align: center;
+}
+
+#myContainer {
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.labels {
+    font-size: 1.3em;
+    font-weight: bold;
+    font-family: 'Michroma';
+}
+
+#myButton {
+    font-size: 1.2em;
+    padding: 10px 15px;
+    border: solid rgb(176, 175, 175) 1px;
+    border-radius: 5px;
+    background-color: #141313;
+    color: #E4E4E4;
+    transition: 0.3s ease;
+    font-family: 'Michroma';
+}
+
+#myButton:hover {
+    background-color: #9a9a9a;
+    color: #141313;
+}
+
+#myButton:active {
+    background-color: #404040;
+    color: #141313;
+}
+
+#myDisplay {
+    font-size: 1.8em;
+    font-family: 'Michroma';
+}
